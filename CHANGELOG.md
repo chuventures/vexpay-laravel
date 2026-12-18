@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.20
+
+- Allows `vexpay/vexpay-php` 0.26: checkout sessions in exact pesos (`amountCop`), customer `reference`, Cobros collection invoices (`collection`, `description`; `invoices()->list(['collection' => …])`) and the COP `pse` channel types (not offered until VEX Pay turns it on).
+- New webhook events: `PaymentRefundRequested` and `PaymentRefundUpdated` (`payment.refund_requested` / `payment.refund_updated`: a buyer's refund request for an unfinished Pago Móvil and each step of it; `paymentId()`, `refundRequestId()`, `status()`), and for partner accounts `SellerUpdated`, `SellerNeedsInfo`, `SellerApproved` and `SellerSuspended` (`seller.*`: a seller you referred changed status).
+- Package homepage now https://vexpay.app/desarrolladores.
+
 ## 0.1.19
 
 - Allows `vexpay/vexpay-php` 0.25: `VexPay::paymentLinks()->create/list/retrieve/cancel` for one-shot payment links, `VexPay::payments()->list()` and `export()` (CSV), `VexPay::webhookEndpoints()->listDeliveries/resendDelivery/rotateSecret`, and `getDocUrl()` on API exceptions (`getErrorCode()` now reads the API's stable `code`). `VexPay::fake()` answers the new operations. README: a section on these calls.

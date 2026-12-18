@@ -20,6 +20,8 @@ final class WebhookEventMap
         'payment.reversed' => W\PaymentReversed::class,
         'payment.chargeback' => W\PaymentChargeback::class,
         'payment.chargeback_closed' => W\PaymentChargebackClosed::class,
+        'payment.refund_requested' => W\PaymentRefundRequested::class,
+        'payment.refund_updated' => W\PaymentRefundUpdated::class,
         'merchant.verified' => W\MerchantVerified::class,
         'merchant.rejected' => W\MerchantRejected::class,
         'merchant.deactivated' => W\MerchantDeactivated::class,
@@ -65,6 +67,10 @@ final class WebhookEventMap
         'test_clock.advancing' => W\TestClockAdvancing::class,
         'test_clock.ready' => W\TestClockReady::class,
         'notification.test' => W\NotificationTest::class,
+        'seller.updated' => W\SellerUpdated::class,
+        'seller.needs_info' => W\SellerNeedsInfo::class,
+        'seller.approved' => W\SellerApproved::class,
+        'seller.suspended' => W\SellerSuspended::class,
     ];
 
     /**
