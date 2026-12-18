@@ -77,6 +77,6 @@ return [
     |
     */
 
-    'js_version' => env('VEXPAY_JS_VERSION', '0.2.0'),
+    'js_version' => env('VEXPAY_JS_VERSION', '0.4.0'),
 
 ];

@@ -34,7 +34,7 @@ final class Checkout extends Component
         $this->clientSecret = $secret;
         $this->scriptUrl = sprintf(
             'https://cdn.jsdelivr.net/npm/@vexpay/js@%s/dist/vexpay.global.js',
-            rawurlencode($version ?? (string) config('vexpay.js_version', '0.2.0')),
+            rawurlencode($version ?? (string) config('vexpay.js_version', '0.4.0')),
         );
     }
 

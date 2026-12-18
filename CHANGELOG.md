@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.21
+
+- `<x-vexpay-checkout>` loads `@vexpay/js` 0.4.0 by default (`VEXPAY_JS_VERSION`; it was still 0.2.0, which opens the checkout on the old pay.vexwallet.co address). Set `VEXPAY_JS_VERSION` to keep another version.
+
 ## 0.1.20
 
 - Allows `vexpay/vexpay-php` 0.26: checkout sessions in exact pesos (`amountCop`), customer `reference`, Cobros collection invoices (`collection`, `description`; `invoices()->list(['collection' => …])`) and the COP `pse` channel types (not offered until VEX Pay turns it on).

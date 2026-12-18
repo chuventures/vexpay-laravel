@@ -18,7 +18,7 @@ final class BladeComponentTest extends TestCase
         $html = Blade::render('<x-vexpay-checkout :checkout="$checkout" class="my-checkout" />', ['checkout' => $checkout]);
 
         self::assertStringContainsString('cs_secret_abc', $html);
-        self::assertStringContainsString('https://cdn.jsdelivr.net/npm/@vexpay/js@0.2.0/dist/vexpay.global.js', $html);
+        self::assertStringContainsString('https://cdn.jsdelivr.net/npm/@vexpay/js@0.4.0/dist/vexpay.global.js', $html);
         self::assertStringContainsString('<div id="vexpay-checkout" class="my-checkout"></div>', $html);
         self::assertStringContainsString('mount("#vexpay-checkout")', $html);
         self::assertStringNotContainsString(self::API_KEY, $html);
